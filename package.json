@@ -10,7 +10,7 @@
     "fetch-images": "node scripts/fetch-old-images.mjs"
   },
   "dependencies": {
-    "astro": "^5.14.0",
+    "astro": "^7.4.7",
     "marked": "^14.1.4"
   }
 }
